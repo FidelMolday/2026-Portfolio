@@ -1,0 +1,43 @@
+.notfound {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 24px;
+}
+
+.notfound__content {
+  max-width: 480px;
+}
+
+.notfound__code {
+  font-size: 14px;
+  letter-spacing: 0.15em;
+  margin-bottom: 20px;
+}
+
+.notfound__title {
+  font-size: clamp(36px, 6vw, 56px);
+  font-weight: 800;
+  margin-bottom: 32px;
+  line-height: 1.1;
+}
+
+.notfound__terminal {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 24px;
+  text-align: left;
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 36px;
+}
+
+.notfound__ctas {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
